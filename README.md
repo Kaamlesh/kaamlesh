@@ -17,4 +17,18 @@
 
 ---
 
-🤙🏁 *just gonna hold the throttle till i see god or the checkered flag*
+## 🔗 Connect with me  
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/kaamlesh)&nbsp;&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)&nbsp;&nbsp;
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/_kaamlesh._)&nbsp;&nbsp;
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:kaamleshj@gmail.com)
+
+---
+
+## 👀 Profile Views
+
+![Profile views](https://komarev.com/ghpvc/?username=kaamlesh&color=blueviolet&style=flat)
+
+---
+
+🤙🏁 *just gonna hold the throttle till i see god or the checkered flag.*
